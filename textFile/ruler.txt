@@ -1,0 +1,58 @@
+﻿danh sách các class:
+warrior
+mage
+healer,
+tanker,
+asssassin,
+archer
+
+danh sách các tộc:
+human
+orc
+angel
+undead
+elf
+
+khắc tộc
+
+human
+-> elf (được ban phước)
+-> orc (thông minh hơn)
+<- angel (tôn thờ)
+<- demon (chịu cám dỗ)
+
+elf
+-> demon (sức mạnh thụ thần)
+-> angel (sức mạnh thụ thần )
+<- orc (thua về độ trâu)
+<- human (thua về lực lượng)
+
+orc (đủ sức kháng sức mạnh elf, ăn con người, chịu chết với thần và quỷ)
+-> elf (ăn chặt)
+-> demon (khó cám dỗ)
+<- angel (chịu thua trước holy)
+<- human (thua về tổ chức)
+
+angel
+-> human
+-> orc
+<- demon
+<- elf
+
+demon
+-> human
+-> angle
+<- orc
+<- elf
+
+Các dạng sức mạnh
+magic
+divinity
+physical
+
+Các thuộc tính
+physical
+magic: fire,...
+divinity: holy, dark
+
+

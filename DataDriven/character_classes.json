@@ -1,0 +1,20 @@
+[
+  {
+    "id": "class_001",
+    "name": "Warrior",
+    "description": "",
+    "bonusHealth": 100,
+    "bonusStamina": 100,
+    "bonusMana": 30,
+    "bonusSpeed": 0,
+    "bonusVision": 5,
+    "bonusAttackRange": 10,
+
+    "bonusPower": {
+      "physical": 20,
+      "magic": 5,
+      "divinity": 5
+    }
+  },
+
+  

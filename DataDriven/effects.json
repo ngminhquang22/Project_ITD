@@ -1,0 +1,352 @@
+[
+  {
+    "id": "eff_stun_01",
+    "name": "Choáng nhẹ",
+    "type": "STATE",
+    "stateName": "isStunned",
+    "duration": 1.0,
+    "isResistable": true,
+    "description": "Làm choáng mục tiêu 1s"
+  },
+  {
+    "id": "eff_stun_02",
+    "name": "Choáng vừa",
+    "type": "STATE",
+    "stateName": "isStunned",
+    "duration": 2.0,
+    "isResistable": true,
+    "description": "Làm choáng mục tiêu 2s"
+  },
+  {
+    "id": "eff_stun_03",
+    "name": "Choáng nặng",
+    "type": "STATE",
+    "stateName": "isStunned",
+    "duration": 3.0,
+    "isResistable": true,
+    "description": "Làm choáng mục tiêu 3s"
+  },
+  {
+    "id": "eff_freeze_01",
+    "name": "Đóng Băng",
+    "type": "STATE",
+    "stateName": "isFrozen",
+    "duration": 2.5,
+    "isResistable": true,
+    "description": "Đóng băng cứng mục tiêu"
+  },
+  {
+    "id": "eff_sleep_01",
+    "name": "Ru Ngủ",
+    "type": "STATE",
+    "stateName": "isSleeping",
+    "duration": 5.0,
+    "isResistable": true,
+    "description": "Mục tiêu ngủ say, tỉnh lại nếu bị tấn công"
+  },
+  {
+    "id": "eff_knockdown_01",
+    "name": "Làm Ngã",
+    "type": "STATE",
+    "stateName": "isKnockedDown",
+    "duration": 1.5,
+    "isResistable": true,
+    "description": "Mục tiêu bị hất ngã xuống đất"
+  },
+  {
+    "id": "eff_root_01",
+    "name": "Trói Chân Nhẹ",
+    "type": "STATE",
+    "stateName": "isRooted",
+    "duration": 1.5,
+    "isResistable": true,
+    "description": "Không thể di chuyển trong 1.5s"
+  },
+  {
+    "id": "eff_root_02",
+    "name": "Trói Chân Nặng",
+    "type": "STATE",
+    "stateName": "isRooted",
+    "duration": 3.0,
+    "isResistable": true,
+    "description": "Không thể di chuyển trong 3s"
+  },
+  {
+    "id": "eff_silence_01",
+    "name": "Câm Lặng",
+    "type": "STATE",
+    "stateName": "isSilenced",
+    "duration": 3.0,
+    "isResistable": true,
+    "description": "Không thể sử dụng kỹ năng"
+  },
+  {
+    "id": "eff_disarm_01",
+    "name": "Tước Vũ Khí",
+    "type": "STATE",
+    "stateName": "isDisarmed",
+    "duration": 3.0,
+    "isResistable": true,
+    "description": "Không thể đánh thường"
+  },
+  {
+    "id": "eff_fear_01",
+    "name": "Hoảng Sợ",
+    "type": "STATE",
+    "stateName": "isFeared",
+    "duration": 2.0,
+    "isResistable": true,
+    "description": "Mục tiêu bỏ chạy khỏi nguồn sợ hãi"
+  },
+  {
+    "id": "eff_charm_01",
+    "name": "Mê Hoặc",
+    "type": "STATE",
+    "stateName": "isCharmed",
+    "duration": 2.0,
+    "isResistable": true,
+    "description": "Mục tiêu đi về phía người mê hoặc"
+  },
+  {
+    "id": "eff_confuse_01",
+    "name": "Hỗn Loạn",
+    "type": "STATE",
+    "stateName": "isConfused",
+    "duration": 3.0,
+    "isResistable": true,
+    "description": "Mục tiêu di chuyển hoặc tấn công ngẫu nhiên"
+  },
+  {
+    "id": "eff_weakness_01",
+    "name": "Suy Yếu Vật Lý",
+    "type": "STAT_MOD",
+    "targetStat": "physical_damage",
+    "operation": "multiply",
+    "value": 0.7,
+    "duration": 5.0,
+    "isResistable": true,
+    "description": "Giảm 30% sát thương vật lý gây ra"
+  },
+  {
+    "id": "eff_blind_01",
+    "name": "Mù Lòa",
+    "type": "STAT_MOD",
+    "targetStat": "vision",
+    "operation": "multiply",
+    "value": 0.2,
+    "duration": 4.0,
+    "isResistable": true,
+    "description": "Giảm 80% tầm nhìn"
+  },
+  {
+    "id": "eff_cripple_01",
+    "name": "Teo Cơ",
+    "type": "STAT_MOD",
+    "targetStat": "attack_range",
+    "operation": "multiply",
+    "value": 0.5,
+    "duration": 5.0,
+    "isResistable": true,
+    "description": "Giảm 50% tầm đánh"
+  },
+  {
+    "id": "eff_slow_01",
+    "name": "Làm Chậm",
+    "type": "STAT_MOD",
+    "targetStat": "speed",
+    "operation": "multiply",
+    "value": 0.6,
+    "duration": 3.0,
+    "isResistable": true,
+    "description": "Giảm 40% tốc độ di chuyển"
+  },
+  {
+    "id": "eff_haste_01",
+    "name": "Tăng Tốc",
+    "type": "STAT_MOD",
+    "targetStat": "speed",
+    "operation": "multiply",
+    "value": 1.4,
+    "duration": 5.0,
+    "isResistable": false,
+    "description": "Tăng 40% tốc độ di chuyển"
+  },
+  {
+    "id": "eff_exhaustion_01",
+    "name": "Kiệt Sức",
+    "type": "PERIODIC",
+    "targetStat": "stamina",
+    "damagePerTick": 20,
+    "interval": 1.0,
+    "duration": 5.0,
+    "isResistable": true,
+    "description": "Mất 20 Thể lực mỗi giây"
+  },
+  {
+    "id": "eff_poison_01",
+    "name": "Trúng Độc",
+    "type": "PERIODIC",
+    "targetStat": "health",
+    "element": "poison",
+    "damagePerTick": 5,
+    "interval": 1.0,
+    "duration": 10.0,
+    "isResistable": true,
+    "description": "Gây sát thương Độc duy trì lâu dài"
+  },
+  {
+    "id": "eff_burn_01",
+    "name": "Thiêu Đốt",
+    "type": "PERIODIC",
+    "targetStat": "health",
+    "element": "fire",
+    "damagePerTick": 10,
+    "interval": 1.0,
+    "duration": 5.0,
+    "isResistable": true,
+    "description": "Gây sát thương Lửa theo thời gian"
+  },
+  {
+    "id": "eff_bleed_01",
+    "name": "Chảy Máu",
+    "type": "PERIODIC",
+    "targetStat": "health",
+    "element": "physical",
+    "damagePerTick": 15,
+    "interval": 0.5,
+    "duration": 3.0,
+    "isResistable": true,
+    "description": "Gây sát thương Vật lý nhanh"
+  },
+  {
+    "id": "eff_regen_health_01",
+    "name": "Hồi Máu Dần",
+    "type": "PERIODIC",
+    "targetStat": "health",
+    "element": "holy",
+    "damagePerTick": -10,
+    "interval": 1.0,
+    "duration": 10.0,
+    "isResistable": false,
+    "description": "Hồi 10 máu mỗi giây"
+  },
+  {
+    "id": "eff_armor_break_01",
+    "name": "Phá Giáp",
+    "type": "AFFINITY_MOD",
+    "targetElement": "physical",
+    "value": 0.3,
+    "duration": 5.0,
+    "isResistable": false,
+    "description": "Tăng 0.3 vào chỉ số nhận sát thương Vật lý"
+  },
+  {
+    "id": "eff_oil_soaked_01",
+    "name": "Tẩm Dầu",
+    "type": "AFFINITY_MOD",
+    "targetElement": "fire",
+    "value": 1.0,
+    "duration": 8.0,
+    "isResistable": false,
+    "description": "Tăng mạnh khả năng nhận sát thương Lửa"
+  },
+  {
+    "id": "eff_holy_mark_01",
+    "name": "Dấu Ấn Thánh",
+    "type": "AFFINITY_MOD",
+    "targetElement": "holy",
+    "value": 0.5,
+    "duration": 5.0,
+    "isResistable": true,
+    "description": "Nhận thêm 50% sát thương từ hệ Holy"
+  },
+  {
+    "id": "eff_curse_01",
+    "name": "Lời Nguyền",
+    "type": "AFFINITY_MOD",
+    "targetElement": "dark",
+    "value": 0.5,
+    "duration": 5.0,
+    "isResistable": true,
+    "description": "Nhận thêm 50% sát thương từ hệ Dark"
+  },
+  {
+    "id": "eff_knockback_01",
+    "name": "Đẩy Lùi",
+    "type": "PHYSICS",
+    "subType": "knockback",
+    "force": 500.0,
+    "direction": "away",
+    "isResistable": false,
+    "description": "Đẩy mục tiêu ra xa khỏi nguồn sát thương"
+  },
+  {
+    "id": "eff_pull_01",
+    "name": "Kéo Về",
+    "type": "PHYSICS",
+    "subType": "pull",
+    "force": 400.0,
+    "direction": "towards",
+    "isResistable": false,
+    "description": "Kéo mục tiêu về phía người sử dụng"
+  },
+  {
+    "id": "eff_airborne_01",
+    "name": "Hất Tung",
+    "type": "PHYSICS",
+    "subType": "vertical",
+    "force": 10.0,
+    "duration": 1.0,
+    "isResistable": false,
+    "description": "Hất mục tiêu lên không trung"
+  },
+  {
+    "id": "eff_shield_wood",
+    "name": "Lá Chắn Gỗ",
+    "type": "SHIELD",
+    "value": 200,
+    "isPercent": false,
+    "duration": 10.0,
+    "isResistable": false,
+    "description": "Tạo lớp giáp ảo hấp thụ 200 sát thương"
+  },
+  {
+    "id": "eff_shield_mana",
+    "name": "Lá Chắn Năng Lượng",
+    "type": "SHIELD",
+    "value": 0.2,
+    "isPercent": true,
+    "targetStat": "max_mana",
+    "duration": 5.0,
+    "isResistable": false,
+    "description": "Tạo lớp giáp ảo bằng 20% Mana tối đa"
+  },
+  {
+    "id": "eff_cleanse_01",
+    "name": "Thanh Tẩy",
+    "type": "META",
+    "action": "remove_negative_effects",
+    "count": 1,
+    "isResistable": false,
+    "description": "Loại bỏ 1 hiệu ứng xấu ngẫu nhiên trên cơ thể"
+  },
+  {
+    "id": "eff_invis_01",
+    "name": "Tàng Hình",
+    "type": "STATE",
+    "stateName": "isInvisible",
+    "duration": 5.0,
+    "isResistable": false,
+    "description": "Không thể bị nhìn thấy hoặc chọn làm mục tiêu"
+  },
+  {
+    "id": "eff_reflect_01",
+    "name": "Phản Đòn",
+    "type": "STATE",
+    "stateName": "isReflecting",
+    "value": 0.3,
+    "duration": 3.0,
+    "isResistable": false,
+    "description": "Phản lại 30% sát thương nhận vào lại kẻ tấn công"
+  }
+]

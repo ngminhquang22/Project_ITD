@@ -1,0 +1,304 @@
+[
+  {
+    "id": "race_001",
+    "name": "Human",
+    "description": "",
+    "baseStats": {
+      "baseHealth": 1000,
+      "baseStamina": 100,
+      "baseMana": 50,
+      "baseSpirit": 50,
+      "baseSpeed": 200,
+      "baseVision": 200,
+      "baseAttackRange": 50,
+      "learningPotential": 150
+    },
+
+    "basePower": {
+      "physical": 20,
+      "magic": 10,
+      "divinity": 10
+    },
+
+    "affinities": {
+      "physical": 1.0,
+      "magic": 1.0,
+      "holy": 0.9,
+      "dark": 1.1,
+      "poison": 1.0
+    }
+  },
+
+  {
+    "id": "race_002",
+    "name": "Elf",
+    "description": "",
+    "baseStats": {
+      "baseHealth": 800,
+      "baseStamina": 70,
+      "baseMana": 110,
+      "baseSpirit": 60,
+      "baseSpeed": 210,
+      "baseVision": 230,
+      "baseAttackRange": 50,
+      "learningPotential": 130
+    },
+
+    "basePower": {
+      "physical": 10,
+      "magic": 20,
+      "divinity": 15
+    },
+
+    "affinities": {
+      "physical": 1.3,
+      "magic": 0.8,
+      "divinity": 1.0,
+      "fire": 1.1,
+      "poison": 1.1
+    }
+  },
+
+  {
+    "id": "race_003",
+    "name": "Orc",
+    "description": "",
+    "baseStats": {
+      "baseHealth": 2000,
+      "baseStamina": 150,
+      "baseMana": 20,
+      "baseSpirit": 0,
+      "baseSpeed": 180,
+      "baseVision": 230,
+      "baseAttackRange": 70,
+      "learningPotential": 100
+    },
+
+    "basePower": {
+      "physical": 40,
+      "magic": 10,
+      "divinity": 0
+    },
+
+    "affinities": {
+      "physical": 0.8,
+      "magic": 1.1,
+      "divinity": 1.2,
+      "fire": 0.8,
+      "poison": 0.6
+    }
+  },
+
+  {
+    "id": "race_004",
+    "name": "Demon",
+    "description": "",
+    "baseStats": {
+      "baseHealth": 1200,
+      "baseStamina": 120,
+      "baseMana": 20,
+      "baseSpirit": 150,
+      "baseSpeed": 210,
+      "baseVision": 250,
+      "baseAttackRange": 60,
+      "learningPotential": 80
+    },
+
+    "basePower": {
+      "physical": 25,
+      "magic": 10,
+      "divinity": 40
+    },
+
+    "affinities": {
+      "physical": 0.9,
+      "magic": 0.8,
+      "holy": 1.5,
+      "dark": 0.0,
+      "fire": 0.8,
+      "poison": 0.8
+    }
+  },
+
+  {
+    "id": "race_005",
+    "name": "Angel",
+    "description": "",
+    "baseStats": {
+      "baseHealth": 850,
+      "baseStamina": 80,
+      "baseMana": 100,
+      "baseSpirit": 150,
+      "baseSpeed": 220,
+      "baseVision": 250,
+      "baseAttackRange": 50,
+      "learningPotential": 130
+    },
+
+    "basePower": {
+      "physical": 10,
+      "magic": 10,
+      "divinity": 40
+    },
+
+    "affinities": {
+      "physical": 1.1,
+      "magic": 1.0,
+      "holy": 0.0,
+      "dark": 1.5
+    }
+  },
+
+  {
+    "id": "race_006",
+    "name": "Dwarf",
+    "description": "Bậc thầy rèn đúc, cứng đầu và khó bị đánh bại.",
+    "baseStats": {
+      "baseHealth": 1300,
+      "baseStamina": 140,
+      "baseMana": 30,
+      "baseSpirit": 40,
+      "baseSpeed": 160,
+      "baseVision": 210,
+      "baseAttackRange": 40,
+      "learningPotential": 140
+    },
+
+    "basePower": {
+      "physical": 30,
+      "magic": 0,
+      "divinity": 10
+    },
+
+    "affinities": {
+      "physical": 0.9,
+      "magic": 0.7,
+      "poison": 0.5,
+      "fire": 0.8,
+      "holy": 1.0,
+      "dark": 1.0
+    }
+  },
+
+  {
+    "id": "race_007",
+    "name": "Beastkin",
+    "description": "Giác quan nhạy bén, tốc độ của loài thú săn mồi.",
+    "baseStats": {
+      "baseHealth": 900,
+      "baseStamina": 130,
+      "baseMana": 30,
+      "baseSpirit": 30,
+      "baseSpeed": 240,
+      "baseVision": 300,
+      "baseAttackRange": 50,
+      "learningPotential": 90
+    },
+
+    "basePower": {
+      "physical": 35,
+      "magic": 0,
+      "divinity": 0
+    },
+
+    "affinities": {
+      "physical": 1.1,
+      "fire": 1.5,
+      "magic": 1.0,
+      "poison": 0.8,
+      "holy": 1.0,
+      "dark": 1.0
+    }
+  },
+
+  {
+    "id": "race_008",
+    "name": "Dragonnewt",
+    "description": "Hậu duệ loài rồng, sở hữu lớp vảy cứng và hơi thở nguyên tố.",
+    "baseStats": {
+      "baseHealth": 1100,
+      "baseStamina": 110,
+      "baseMana": 80,
+      "baseSpirit": 80,
+      "baseSpeed": 190,
+      "baseVision": 220,
+      "baseAttackRange": 60,
+      "learningPotential": 110
+    },
+    "basePower": {
+      "physical": 25,
+      "magic": 25,
+      "divinity": 10
+    },
+    "affinities": {
+      "physical": 0.8,
+      "fire": 0.0,
+      "magic": 1.2,
+      "poison": 1.0,
+      "holy": 1.0,
+      "dark": 1.0
+    }
+  },
+
+  {
+    "id": "race_creep_01",
+    "name": "Goblin",
+    "description": "Sinh vật nhỏ bé, gian xảo, thường đi theo đàn.",
+    "baseStats": {
+      "baseHealth": 300,
+      "baseStamina": 50,
+      "baseMana": 0,
+      "baseSpirit": 0,
+      "baseSpeed": 210,
+      "baseVision": 150,
+      "baseAttackRange": 30,
+      "learningPotential": 0
+    },
+    "basePower": {
+      "physical": 15,
+      "magic": 0,
+      "divinity": 0
+    },
+    "affinities": {
+      "physical": 1.2,
+      "magic": 1.0,
+      "fire": 1.5,
+      "poison": 1.0,
+      "holy": 1.0,
+      "dark": 1.0
+    }
+  },
+
+  {
+    "id": "race_creep_02",
+    "name": "Slime",
+    "description": "Khối chất lỏng di động, kháng vật lý nhưng sợ phép thuật.",
+    "baseStats": {
+      "baseHealth": 600,
+      "baseStamina": 200,
+      "baseMana": 0,
+      "baseSpirit": 0,
+      "baseSpeed": 80,
+      "baseVision": 100,
+      "baseAttackRange": 20,
+      "learningPotential": 0
+    },
+
+    "basePower": {
+      "physical": 10,
+      "magic": 15,
+      "divinity": 0
+    },
+
+    "affinities": {
+      "physical": 0.3,
+      "magic": 2.0,
+      "fire": 3.0,
+      "poison": 0.0,
+      "holy": 1.0,
+      "dark": 1.0
+    }
+  }
+
+
+]
